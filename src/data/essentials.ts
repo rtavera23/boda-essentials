@@ -154,26 +154,27 @@ export const adoption = {
       id: 'goliath',
       name: 'Goliath',
       description:
-        'Naranja y blanco. Tímido al principio, pero muy cariñoso cuando coge confianza.',
+        'Macho naranja y blanco. Tímido al principio, pero muy cariñoso cuando coge confianza.',
     },
     {
       id: 'stitch',
       name: 'Stitch',
-      description: 'Atigrado con pecho y patitas blancas. Curioso, juguetón y muy fotogénico.',
+      description:
+        'Hembra atigrada con pecho y patitas blancas. Curiosa, juguetona y muy fotogénica.',
     },
   ],
   gallery: [
     {
       src: '/cats/goliath-stitch-duo.jpg',
-      alt: 'Goliath (naranja) y Stitch (atigrado) tumbados juntos en el suelo',
+      alt: 'Goliath (macho naranja) y Stitch (hembra atigrada) tumbados juntos en el suelo',
     },
     {
       src: '/cats/goliath-portrait.jpg',
-      alt: 'Goliath, gato naranja y blanco, dentro del árbol para gatos',
+      alt: 'Goliath, macho naranja y blanco, dentro del árbol para gatos',
     },
     {
       src: '/cats/stitch-portrait.jpg',
-      alt: 'Stitch, gato atigrado con blanco, sentado mirando a cámara',
+      alt: 'Stitch, hembra atigrada con blanco, sentada mirando a cámara',
     },
     {
       src: '/cats/together-tree.jpg',
