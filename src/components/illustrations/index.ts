@@ -1,0 +1,8 @@
+export { FanIllustration } from './FanIllustration'
+export { AllergensIllustration } from './AllergensIllustration'
+export { QrIllustration } from './QrIllustration'
+export { DanceShoesIllustration } from './DanceShoesIllustration'
+export { PhoneIllustration } from './PhoneIllustration'
+export { ClockIllustration } from './ClockIllustration'
+export { CelebrationIllustration } from './CelebrationIllustration'
+export { BotanicalDecoration } from './BotanicalDecoration'

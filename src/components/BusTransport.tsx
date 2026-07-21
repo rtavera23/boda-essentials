@@ -1,0 +1,63 @@
+import { busService } from '../data/essentials'
+import { useInView } from '../hooks/useInView'
+
+export function BusTransport() {
+  const { ref, inView } = useInView<HTMLElement>()
+
+  return (
+    <section
+      id="autobus"
+      ref={ref}
+      className={`bus reveal${inView ? ' is-visible' : ''}`}
+      aria-labelledby="bus-title"
+    >
+      <p className="eyebrow">Cómo moverse</p>
+      <h2 id="bus-title" className="bus__title">
+        {busService.title}
+      </h2>
+      <p className="bus__lead">{busService.lead}</p>
+
+      <article className="bus-card bus-card--outbound">
+        <p className="bus-card__eyebrow">{busService.outbound.label}</p>
+        <h3 className="bus-card__time">{busService.outbound.time}</h3>
+        <dl className="bus-card__details">
+          <div>
+            <dt>Sale desde</dt>
+            <dd>{busService.outbound.from}</dd>
+          </div>
+          <div>
+            <dt>Destino</dt>
+            <dd>{busService.outbound.to}</dd>
+          </div>
+        </dl>
+        <p className="bus-card__note">{busService.outbound.note}</p>
+      </article>
+
+      <div className="bus__returns">
+        {busService.returns.map((trip) => (
+          <article key={trip.label} className="bus-card bus-card--return">
+            <p className="bus-card__eyebrow">{trip.label}</p>
+            <h3 className="bus-card__time">{trip.time}</h3>
+            <p className="bus-card__stops-label">Paradas</p>
+            <ul className="bus-card__stops">
+              {trip.stops.map((stop) => (
+                <li key={stop}>{stop}</li>
+              ))}
+            </ul>
+          </article>
+        ))}
+      </div>
+
+      <div className="bus__venues">
+        <p>
+          <span>Celebración religiosa</span>
+          {busService.venues.ceremony}
+        </p>
+        <p>
+          <span>Masía</span>
+          {busService.venues.reception}
+        </p>
+      </div>
+    </section>
+  )
+}

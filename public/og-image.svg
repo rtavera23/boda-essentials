@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F0E7"/>
+      <stop offset="55%" stop-color="#EDE4D6"/>
+      <stop offset="100%" stop-color="#E8DCC8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="70%" cy="35%" r="45%">
+      <stop offset="0%" stop-color="#D9BE8A" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#D9BE8A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <circle cx="980" cy="160" r="120" fill="none" stroke="#18362F" stroke-width="1.5" opacity="0.25" stroke-dasharray="4 10"/>
+  <path d="M940 120 C970 110 995 130 985 160 C960 150 940 140 940 120Z" fill="#18362F" opacity="0.12" stroke="#18362F" stroke-width="1.2"/>
+  <path d="M1000 170 C1025 185 1020 215 990 220 C995 195 1000 180 1000 170Z" fill="#B48943" opacity="0.25" stroke="#B48943" stroke-width="1.2"/>
+  <path d="M960 200 C980 230 950 255 925 245 C935 220 950 205 960 200Z" fill="#C87655" opacity="0.2" stroke="#C87655" stroke-width="1.2"/>
+  <text x="96" y="170" fill="#B48943" font-family="Georgia, serif" font-size="28" letter-spacing="6">25 · 07 · 2026</text>
+  <text x="96" y="290" fill="#18362F" font-family="Georgia, serif" font-size="84" font-weight="500">Essentials para</text>
+  <text x="96" y="380" fill="#18362F" font-family="Georgia, serif" font-size="84" font-weight="500">el gran día</text>
+  <text x="96" y="460" fill="#49635C" font-family="Arial, sans-serif" font-size="28">Dolo &amp; Radha · Valencia</text>
+  <rect x="96" y="510" width="180" height="2" fill="#B48943"/>
+</svg>

@@ -1,0 +1,342 @@
+/* Illustration & motion — prefer transform/opacity */
+
+@keyframes fan-sway {
+  0%,
+  100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(5deg);
+  }
+}
+
+@keyframes fan-open {
+  0%,
+  100% {
+    transform: rotate(-8deg);
+  }
+  50% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes label-pop {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: translateY(0);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes focus-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+}
+
+@keyframes qr-scan {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(80px);
+    opacity: 0;
+  }
+}
+
+@keyframes qr-cell-in {
+  0%,
+  20% {
+    opacity: 0.15;
+    transform: scale(0.7);
+  }
+  40%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes shoe-tap {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(-2deg);
+  }
+}
+
+@keyframes shoe-tap-alt {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-3px) rotate(2deg);
+  }
+}
+
+@keyframes battery-charge {
+  0% {
+    width: 8px;
+  }
+  100% {
+    width: 36px;
+  }
+}
+
+@keyframes screen-glow {
+  0%,
+  100% {
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+@keyframes clock-tick {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes confetti-drift {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0.75;
+  }
+  50% {
+    transform: translateY(8px) rotate(12deg);
+    opacity: 1;
+  }
+}
+
+@keyframes heart-soft {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.03);
+  }
+}
+
+@keyframes botanical-breathe {
+  0%,
+  100% {
+    transform: rotate(-1.5deg) translateY(0);
+  }
+  50% {
+    transform: rotate(1.5deg) translateY(-3px);
+  }
+}
+
+@keyframes draw-line {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes journey-dot {
+  0%,
+  100% {
+    box-shadow: 0 0 0 6px rgba(180, 137, 67, 0.1);
+  }
+  50% {
+    box-shadow: 0 0 0 10px rgba(180, 137, 67, 0.18);
+  }
+}
+
+.fan-illustration.is-animated .fan-pivot {
+  transform-origin: 100px 168px;
+  animation: fan-sway 5.5s ease-in-out infinite;
+}
+
+.fan-illustration.is-animated .fan-blade--left,
+.fan-illustration.is-animated .fan-blade--right {
+  transform-origin: 100px 168px;
+  animation: fan-open 5.5s ease-in-out infinite;
+}
+
+.fan-illustration.is-animated .fan-blade--left {
+  animation-direction: alternate;
+}
+
+.allergens-illustration.is-animated .allergen-label--1 {
+  animation: label-pop 4.2s ease-in-out infinite;
+}
+
+.allergens-illustration.is-animated .allergen-label--2 {
+  animation: label-pop 4.2s ease-in-out 0.6s infinite;
+}
+
+.allergens-illustration.is-animated .allergen-label--3 {
+  animation: label-pop 4.2s ease-in-out 1.1s infinite;
+}
+
+.allergens-illustration.is-animated .allergen-focus {
+  transform-origin: 110px 118px;
+  animation: focus-pulse 3.6s ease-in-out infinite;
+}
+
+.qr-illustration.is-animated .qr-scan {
+  animation: qr-scan 3.2s ease-in-out infinite;
+}
+
+.qr-illustration.is-animated .qr-cell {
+  transform-origin: center;
+  animation: qr-cell-in 3.2s ease-in-out infinite;
+}
+
+.qr-illustration.is-animated .qr-cell:nth-of-type(odd) {
+  animation-delay: 0.35s;
+}
+
+.shoes-illustration.is-animated .shoe--left {
+  transform-origin: 80px 110px;
+  animation: shoe-tap 1.6s ease-in-out infinite;
+}
+
+.shoes-illustration.is-animated .shoe--right {
+  transform-origin: 140px 90px;
+  animation: shoe-tap-alt 1.6s ease-in-out 0.35s infinite;
+}
+
+.shoes-illustration.is-animated .shoe-note {
+  animation: confetti-drift 2.4s ease-in-out infinite;
+}
+
+.phone-illustration.is-animated .battery-fill {
+  animation: battery-charge 2.8s ease-in-out infinite alternate;
+}
+
+.phone-illustration.is-animated .phone-glow {
+  animation: screen-glow 2.8s ease-in-out infinite;
+}
+
+.clock-illustration.is-animated .clock-minute {
+  transform-origin: 100px 100px;
+  animation: clock-tick 18s linear infinite;
+}
+
+.clock-illustration.is-animated .clock-arc {
+  animation: label-pop 3.5s ease-in-out infinite;
+}
+
+.celebration-illustration.is-animated .heart--main {
+  transform-origin: 110px 100px;
+  animation: heart-soft 3.2s ease-in-out infinite;
+}
+
+.celebration-illustration.is-animated .confetti--1 {
+  animation: confetti-drift 3s ease-in-out infinite;
+}
+
+.celebration-illustration.is-animated .confetti--2 {
+  animation: confetti-drift 3.4s ease-in-out 0.3s infinite;
+}
+
+.celebration-illustration.is-animated .confetti--3 {
+  animation: confetti-drift 2.8s ease-in-out 0.5s infinite;
+}
+
+.celebration-illustration.is-animated .confetti--4 {
+  animation: confetti-drift 3.6s ease-in-out 0.2s infinite;
+}
+
+.celebration-illustration.is-animated .confetti--5,
+.celebration-illustration.is-animated .confetti--6,
+.celebration-illustration.is-animated .star {
+  animation: confetti-drift 3.1s ease-in-out 0.4s infinite;
+}
+
+.botanical.is-animated {
+  transform-origin: center;
+  animation: botanical-breathe 7s ease-in-out infinite;
+}
+
+.botanical--wreath.is-animated .botanical-orbit {
+  transform-origin: 120px 120px;
+  animation: botanical-breathe 10s ease-in-out infinite;
+}
+
+.journey.is-visible .journey__line {
+  animation: draw-line 900ms var(--ease) both;
+}
+
+.journey.is-visible .journey__step {
+  animation: label-pop 1.2s var(--ease) both;
+  animation-delay: calc(var(--step-index, 0) * 120ms);
+}
+
+.journey.is-visible .journey__dot {
+  animation: journey-dot 2.8s ease-in-out infinite;
+  animation-delay: calc(var(--step-index, 0) * 120ms);
+}
+
+.hero__scroll-line {
+  transform-origin: top center;
+  animation: draw-line 1.8s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal,
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .illustration.is-animated *,
+  .botanical.is-animated,
+  .botanical.is-animated *,
+  .journey.is-visible .journey__line,
+  .journey.is-visible .journey__step,
+  .journey.is-visible .journey__dot,
+  .hero__scroll-line,
+  .btn,
+  .checklist-progress__fill,
+  .essential-card {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .qr-illustration .qr-scan {
+    opacity: 0.7;
+    transform: translateY(40px);
+  }
+
+  .phone-illustration .battery-fill {
+    width: 36px;
+  }
+}
