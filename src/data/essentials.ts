@@ -153,34 +153,35 @@ export const adoption = {
     {
       id: 'goliath',
       name: 'Goliath',
-      description: 'Atigrado con pecho y patitas blancas. Curioso, cariñoso y muy fotogénico.',
+      description:
+        'Naranja y blanco. Tímido al principio, pero muy cariñoso cuando coge confianza.',
     },
     {
       id: 'stitch',
       name: 'Stitch',
-      description: 'Naranja y blanco, juguetón y dulce. Ideal para una casa con mucho mimo.',
+      description: 'Atigrado con pecho y patitas blancas. Curioso, juguetón y muy fotogénico.',
     },
   ],
   gallery: [
     {
       src: '/cats/goliath-stitch-duo.jpg',
-      alt: 'Goliath y Stitch tumbados juntos en el suelo',
+      alt: 'Goliath (naranja) y Stitch (atigrado) tumbados juntos en el suelo',
     },
     {
       src: '/cats/goliath-portrait.jpg',
-      alt: 'Goliath, gato atigrado con blanco, sentado mirando a cámara',
+      alt: 'Goliath, gato naranja y blanco, dentro del árbol para gatos',
     },
     {
       src: '/cats/stitch-portrait.jpg',
-      alt: 'Stitch, gato naranja y blanco, dentro del árbol para gatos',
+      alt: 'Stitch, gato atigrado con blanco, sentado mirando a cámara',
     },
     {
       src: '/cats/together-tree.jpg',
-      alt: 'Goliath y Stitch en el árbol para gatos junto a la ventana',
+      alt: 'Stitch y Goliath en el árbol para gatos junto a la ventana',
     },
     {
-      src: '/cats/stitch-playful.jpg',
-      alt: 'Stitch tumbado de panza arriba en la cama',
+      src: '/cats/goliath-playful.jpg',
+      alt: 'Goliath tumbado de panza arriba en la cama',
     },
   ],
 } as const
