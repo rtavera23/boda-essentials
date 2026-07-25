@@ -113,8 +113,14 @@ export const busService = {
   outbound: {
     label: 'Ida',
     time: '19:15 – 19:30 h (aprox.)',
-    from: 'Av. d’Amado Granell Mesado, 34 · cerca de la celebración religiosa',
-    to: 'Masía San Antonio de Poyo',
+    from: {
+      label: 'Punto de recogida cerca de la celebración religiosa',
+      mapsUrl: 'https://maps.app.goo.gl/sbDm6FR7vgK5yUxJ8',
+    },
+    to: {
+      label: 'Masía San Antonio de Poyo',
+      mapsUrl: 'https://maps.app.goo.gl/8fdkMbNC4TLLgVVBA',
+    },
     note: 'Salida tras la celebración religiosa, dirección a la masía.',
   },
   returns: [
@@ -130,8 +136,14 @@ export const busService = {
     },
   ],
   venues: {
-    ceremony: 'Iglesia Epifanía del Señor · C/ de Montitxelvo, 16-18, 46006 València',
-    reception: 'Masía San Antonio de Poyo · Polígono Industrial La Reva, Sector 13, 46190 Valencia',
+    ceremony: {
+      label: 'Iglesia Epifanía del Señor · C/ de Montitxelvo, 16-18, 46006 València',
+      mapsUrl: 'https://maps.app.goo.gl/SBsrPZjB1M2YzKkg9',
+    },
+    reception: {
+      label: 'Masía San Antonio de Poyo · Polígono Industrial La Reva, Sector 13, 46190 Valencia',
+      mapsUrl: 'https://maps.app.goo.gl/8fdkMbNC4TLLgVVBA',
+    },
   },
 } as const
 

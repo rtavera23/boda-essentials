@@ -82,11 +82,22 @@ describe('Essentials page', () => {
     expect(screen.getByText('Celebración religiosa', { selector: '.journey__label' })).toBeInTheDocument()
   })
 
-  it('renders bus departure and return details', () => {
+  it('renders bus departure and return details with map links', () => {
     render(<App />)
 
     expect(screen.getByRole('heading', { name: /Autobús del día/i })).toBeInTheDocument()
-    expect(screen.getByText(/Av\. d’Amado Granell Mesado, 34/i)).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: /Punto de recogida cerca de la celebración religiosa/i })).toHaveAttribute(
+      'href',
+      'https://maps.app.goo.gl/sbDm6FR7vgK5yUxJ8',
+    )
+    expect(screen.getByRole('link', { name: /Iglesia Epifanía del Señor/i })).toHaveAttribute(
+      'href',
+      'https://maps.app.goo.gl/SBsrPZjB1M2YzKkg9',
+    )
+    expect(screen.getAllByRole('link', { name: /Masía San Antonio de Poyo/i })[0]).toHaveAttribute(
+      'href',
+      'https://maps.app.goo.gl/8fdkMbNC4TLLgVVBA',
+    )
     expect(screen.getByText(/19:15 – 19:30/i)).toBeInTheDocument()
     expect(screen.getByText(/02:00 h/i)).toBeInTheDocument()
     expect(screen.getByText(/04:00 h/i)).toBeInTheDocument()

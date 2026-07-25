@@ -833,6 +833,31 @@ input {
   color: var(--green);
 }
 
+.bus__maps-link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+}
+
+.bus__maps-link:hover {
+  text-decoration-color: currentColor;
+}
+
+.bus__maps-hint {
+  font-size: 0.85em;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.bus-card--outbound .bus__maps-hint {
+  color: var(--gold-soft);
+}
+
+.bus__venues .bus__maps-hint {
+  color: var(--gold);
+}
+
 /* Adoption */
 .adoption {
   padding: 3rem 0 2rem;

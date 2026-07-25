@@ -1,6 +1,15 @@
 import { busService } from '../data/essentials'
 import { useInView } from '../hooks/useInView'
 
+function MapsLink({ href, children }: { href: string; children: string }) {
+  return (
+    <a className="bus__maps-link" href={href} target="_blank" rel="noreferrer">
+      {children}
+      <span className="bus__maps-hint"> Ver en Maps</span>
+    </a>
+  )
+}
+
 export function BusTransport() {
   const { ref, inView } = useInView<HTMLElement>()
 
@@ -23,11 +32,19 @@ export function BusTransport() {
         <dl className="bus-card__details">
           <div>
             <dt>Sale desde</dt>
-            <dd>{busService.outbound.from}</dd>
+            <dd>
+              <MapsLink href={busService.outbound.from.mapsUrl}>
+                {busService.outbound.from.label}
+              </MapsLink>
+            </dd>
           </div>
           <div>
             <dt>Destino</dt>
-            <dd>{busService.outbound.to}</dd>
+            <dd>
+              <MapsLink href={busService.outbound.to.mapsUrl}>
+                {busService.outbound.to.label}
+              </MapsLink>
+            </dd>
           </div>
         </dl>
         <p className="bus-card__note">{busService.outbound.note}</p>
@@ -51,11 +68,15 @@ export function BusTransport() {
       <div className="bus__venues">
         <p>
           <span>Celebración religiosa</span>
-          {busService.venues.ceremony}
+          <MapsLink href={busService.venues.ceremony.mapsUrl}>
+            {busService.venues.ceremony.label}
+          </MapsLink>
         </p>
         <p>
           <span>Masía</span>
-          {busService.venues.reception}
+          <MapsLink href={busService.venues.reception.mapsUrl}>
+            {busService.venues.reception.label}
+          </MapsLink>
         </p>
       </div>
     </section>
